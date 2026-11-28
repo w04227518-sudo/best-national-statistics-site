@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea in Numbers — South Korea statistics, sourced &amp; dated</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true">◆</span><span class="brand-name">Korea in Numbers</span><span class="brand-sub">대한민국 통계 · South Korea</span></a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav">Menu ▾</button>
+    <nav id="mainNav" class="main-nav" aria-label="Sections">
+      <a href="#overview" data-page="overview">Overview</a>
+      <a href="#people" data-page="people">People</a>
+      <a href="#economy" data-page="economy">Economy</a>
+      <a href="#regions" data-page="regions">Regions</a>
+      <a href="#explore" data-page="explore">Explore</a>
+      <a href="#sources" data-page="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ OVERVIEW ============ -->
+  <section class="page" id="page-overview">
+    <p class="kicker">South Korea at a glance</p>
+    <h1>Korea in Numbers</h1>
+    <p class="lede">Every figure on this site comes with its source and its year. South Korea
+    in 2024: a population that has stopped growing, the world’s lowest fertility
+    rate, and record exports — the numbers, checked against the releases that
+    published them.</p>
+    <p class="updated">Figures as published to November 2026 · Sources: Statistics Korea (Ministry
+    of Data and Statistics), Bank of Korea, MOTIE, Destatis, World Bank, OECD</p>
+
+    <div class="kpi-grid" id="kpiGrid" aria-label="Key indicators"></div>
+    <p class="hint">Click any card to see the chart behind it.</p>
+
+    <div class="takeaways" aria-label="Three things to know">
+      <div class="takeaway"><span class="take-num">0.72</span><span class="take-text">children per woman in 2023 — the lowest fertility rate in the world</span></div>
+      <div class="takeaway"><span class="take-num">50.8%</span><span class="take-text">of all Koreans live in the capital area (Seoul, Gyeonggi, Incheon)</span></div>
+      <div class="takeaway"><span class="take-num">$683.8B</span><span class="take-text">of goods exported in 2024 — an all-time high</span></div>
+    </div>
+
+    <div class="card chart-card">
+      <div class="card-head">
+        <h2 id="popChart">A population that peaked in 2020</h2>
+        <div class="range-btns" role="group" aria-label="Chart range">
+          <button data-range="all" class="range-btn active">1960–2024</button>
+          <button data-range="2000" class="range-btn">2000–2024</button>
+          <button data-range="2010" class="range-btn">2010–2024</button>
+        </div>
+      </div>
+      <p class="chart-intro">South Korea grew from 25.0 million people in 1960 to 51.8 million in
+      2020, then stopped growing. The 2024 census counted 51.81 million on
+      1 November 2024 — 30,000 more than a year earlier, but births (238.3
+      thousand) still fall far short of deaths.</p>
+      <div id="popChartBox" class="chart-box"></div>
+      <p class="footnote">Millions of people, mid-year estimates. Source: World Bank WDI
+      (SP.POP.TOTL); 2024 census count 51.81M, Ministry of Data and Statistics,
+      released 2025-07-29.</p>
+    </div>
+
+    <div class="card">
+      <h2>Latest releases</h2>
+      <ul class="releases" id="releaseList"></ul>
+    </div>
+  </section>
+
+  <!-- ============ PEOPLE ============ -->
+  <section class="page" id="page-people" hidden>
+    <p class="kicker">People</p>
+    <h1>A country that has stopped growing</h1>
+    <p class="lede">South Korea’s population peaked in 2020 at about 51.84 million and has
+    barely moved since. Births rose in 2024 for the first time in nine years —
+    238.3 thousand, up 3.6% — but at a fertility rate of 0.72 children per
+    woman, the lowest in the world, each generation is barely a third the size
+    of the one before it.</p>
+
+    <div class="card chart-card">
+      <div class="card-head">
+        <h2 id="tfrChart">Fertility: from about 6.0 to 0.72</h2>
+      </div>
+      <p class="chart-intro">In 1960 a Korean woman had about six children on average. The rate
+      fell below two in the late 1980s, below one in 2018, and reached 0.72
+      in 2023. It ticked up to 0.75 in 2024 — the first rise in nine years,
+      and still the lowest in the OECD.</p>
+      <div id="tfrChartBox" class="chart-box"></div>
+      <p class="footnote">Children per woman. Source: World Bank WDI (SP.DYN.TFRT.IN); 2024
+      cross-checked with KOSTAT Birth Statistics in 2024, released 2025-08-27.
+      1960 figure: OECD Society at a Glance 2024.</p>
+    </div>
+
+    <div class="card chart-card">
+      <div class="card-head">
+        <h2 id="ageChart">An ageing population</h2>
+      </div>
+      <p class="chart-intro">One in five Koreans is now 65 or older. The working-age population —
+      36.26 million people, 70.0% of the total — has been shrinking since 2018,
+      while the number of children keeps falling.</p>
+      <div id="ageChartBox" class="chart-box"></div>
+      <p class="footnote">Share of population, 1 Nov 2024. Source: 2024 Population and Housing
+      Census (register-based). On a mid-year resident basis Destatis / World
+      Bank give 10.6% / 70.2% / 19.3% — see Sources &amp; Methods for why the
+      two bases differ slightly.</p>
+    </div>
+
+    <div class="card">
+      <h2>Households are shrinking too</h2>
+      <ul class="fact-list">
+        <li><strong>2.19 people</strong> — average household size in 2024 (23.00 million households, +1.2% on 2023).</li>
+        <li><strong>65.1%</strong> — of general households are one- or two-person households (14.52 million).</li>
+        <li><strong>36.1%</strong> — of general households are one-person households (8.04 million).</li>
+        <li><strong>26.31 million</strong> — people live in the capital area, 50.8% of the country, and its share is still rising.</li>
+        <li><strong>0.58</strong> — Seoul’s fertility rate in 2024, the lowest of any region; Jeonnam and Sejong were highest at 1.03.</li>
+      </ul>
+      <p class="footnote">Source: 2024 Population and Housing Census, released 2025-07-29;
+      Birth Statistics in 2024, released 2025-08-27.</p>
+    </div>
+  </section>
+
+  <!-- ============ ECONOMY ============ -->
+  <section class="page" id="page-economy" hidden>
+    <p class="kicker">Economy</p>
+    <h1>An export economy, back to growth</h1>
+    <p class="lede">Real GDP grew 2.0% in 2024, after 1.4% in 2023, on the back of
+    semiconductor exports. GDP was $1,875.4 billion — $36,239 per person —
+    and goods exports hit an all-time high of $683.8 billion.</p>
+
+    <div class="card chart-card">
+      <div class="card-head">
+        <h2 id="growthChart">Real GDP growth, 2019–2024</h2>
+      </div>
+      <p class="chart-intro">The pandemic year 2020 shrank the economy by 0.7%; the rebound in 2021
+      was 4.3%. Growth has run at 1–3% a year since.</p>
+      <div id="growthChartBox" class="chart-box"></div>
+      <p class="footnote">Annual change in real GDP, %. Source: Bank of Korea, National Accounts
+      (chained 2020 prices).</p>
+    </div>
+
+    <div class="two-col">
+      <div class="card chart-card">
+        <h2>What Korea makes</h2>
+        <p class="chart-intro">Services dominate the economy; industry — led by semiconductors,
+        cars and ships — is about a third.</p>
+        <div id="industryChartBox" class="chart-box"></div>
+        <p class="footnote">Share of gross value added, 2023. Source: Destatis basic indicators
+        (remainder: net taxes on products).</p>
+      </div>
+      <div class="card chart-card">
+        <h2 id="tradeChart">Trade in 2024</h2>
+        <dl class="trade-list">
+          <div><dt>Goods exports</dt><dd>$683.8B <span class="delta up">all-time high</span></dd></div>
+          <div><dt>Goods imports</dt><dd>$632.0B</dd></div>
+          <div><dt>Goods surplus</dt><dd>$51.8B</dd></div>
+          <div><dt>World rank, exports</dt><dd>6th largest exporter</dd></div>
+        </dl>
+        <p class="footnote">Source: Ministry of Trade, Industry and Energy (MOTIE), released
+        2025-01-01. Goods and services together: exports $831.9B, imports
+        $755.5B (World Bank WDI).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Prices and jobs</h2>
+      <ul class="fact-list">
+        <li><strong>2.3%</strong> — consumer price inflation in 2024, down from 3.6% in 2023 and 5.1% in 2022 (World Bank WDI).</li>
+        <li><strong>2.6%</strong> — unemployment rate in 2024 (Destatis basic indicators).</li>
+        <li><strong>5.9%</strong> — youth unemployment rate in 2024 (Destatis basic indicators).</li>
+        <li><strong>64.2%</strong> — labour-force participation rate in 2024; labour force 29.69 million (Destatis).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REGIONS ============ -->
+  <section class="page" id="page-regions" hidden>
+    <p class="kicker">Regions</p>
+    <h1>Half the country lives around Seoul</h1>
+    <p class="lede">Gyeonggi-do, the province around the capital, is the biggest region at
+    13.69 million people — more than Seoul itself. Click a region to see its
+    figures; growth is fastest in Gyeonggi (3.6%) and slowest in Daegu (−0.8%).</p>
+
+    <div class="card chart-card">
+      <h2>Population by region, Dec 2024</h2>
+      <div id="regionChartBox" class="chart-box"></div>
+      <p class="footnote">Resident registration, Ministry of the Interior and Safety, Dec 2024.
+      Daegu figure as published by Daegu Metropolitan City.</p>
+    </div>
+
+    <div class="card">
+      <h2>Regional table</h2>
+      <p class="chart-intro">Click a row to see the region in detail.</p>
+      <div class="table-scroll">
+        <table class="data-table" id="regionTable">
+          <thead><tr>
+            <th data-sort="name">Region</th>
+            <th data-sort="population">Population (Dec 2024)</th>
+            <th data-sort="share">Share of Korea</th>
+            <th data-sort="grdpGrowth">Real GRDP growth 2024</th>
+          </tr></thead>
+          <tbody id="regionTableBody"></tbody>
+        </table>
+      </div>
+      <div id="regionDetail" class="region-detail" aria-live="polite"></div>
+      <p class="footnote">GRDP growth: real, chained 2020 prices. Source: Preliminary Results of
+      Regional Income in 2024, Ministry of Data and Statistics, released
+      2025-12-23. National GRDP was 2,561 trillion won in 2024.</p>
+    </div>
+  </section>
+
+  <!-- ============ EXPLORE ============ -->
+  <section class="page" id="page-explore" hidden>
+    <p class="kicker">Explore the data</p>
+    <h1>Every indicator, 2019–2024</h1>
+    <p class="lede">Search or sort the table. Every row names its source; the CSV button
+    downloads exactly what you see.</p>
+    <div class="card">
+      <div class="explore-tools">
+        <label class="search-label">Search indicators
+          <input type="search" id="exploreSearch" placeholder="Try “fertility”, “GDP” or “trade”…" autocomplete="off">
+        </label>
+        <button id="csvBtn" class="btn" type="button">Download CSV</button>
+        <span id="exploreCount" class="count" aria-live="polite"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="exploreTable">
+          <thead><tr>
+            <th data-sort="label">Indicator</th>
+            <th data-sort="v2019">2019</th>
+            <th data-sort="v2020">2020</th>
+            <th data-sort="v2021">2021</th>
+            <th data-sort="v2022">2022</th>
+            <th data-sort="v2023">2023</th>
+            <th data-sort="v2024">2024</th>
+            <th data-sort="source">Source</th>
+          </tr></thead>
+          <tbody id="exploreTableBody"></tbody>
+        </table>
+      </div>
+      <p class="footnote">Values are rounded for display; download the CSV for full precision.
+      GDP growth is the Bank of Korea series (chained 2020 prices); all other
+      rows are World Bank WDI. Unemployment is not in this table: the national
+      figure (2.6% in 2024, Destatis) and the modelled series use different
+      definitions, so they are not mixed here — see Economy.</p>
+    </div>
+  </section>
+
+  <!-- ============ SOURCES ============ -->
+  <section class="page" id="page-sources" hidden>
+    <p class="kicker">Sources &amp; methods</p>
+    <h1>Where every number comes from</h1>
+    <p class="lede">Nothing on this site is estimated by us. Each figure is an official
+    release, named with its publisher and date. Where two official sources
+    count the same thing differently, we say so.</p>
+    <div class="card">
+      <h2>Methods</h2>
+      <ul class="fact-list">
+        <li><strong>Current vs constant prices.</strong> GDP in dollars is at current prices; GDP growth is in real (constant-price) terms, chained to 2020 prices, as the Bank of Korea publishes it.</li>
+        <li><strong>Two population bases.</strong> The census counts people on 1 November 2024 (51.81M; age shares 10.5 / 70.0 / 19.5). World Bank / Destatis use mid-year resident estimates (51.75M; 10.6 / 70.2 / 19.3). Both are shown, each labelled with its basis.</li>
+        <li><strong>Goods vs goods and services.</strong> MOTIE reports trade in goods only (exports $683.8B in 2024). The World Bank series in Explore covers goods and services together (exports $831.9B). The two are never added together.</li>
+        <li><strong>Rounding.</strong> Display values are rounded; the CSV download carries full precision. Shares may sum to 99.9% or 100.1% after rounding.</li>
+        <li><strong>Regions.</strong> Populations are resident-registration counts (Dec 2024), not census counts; GRDP growth is real, chained 2020 prices.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Sources</h2>
+      <ol class="source-list" id="sourceList"></ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Korea in Numbers</strong> — an independent statistics site. Figures are
+    official releases, each with its source and year; see Sources &amp; Methods.
+    Built from static files, no network requests, no tracking.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

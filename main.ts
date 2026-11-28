@@ -11,7 +11,9 @@ import { buildDossier } from './vendor/makefun-frontend.ts';
 const repoRoot = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
-rmSync(outDir, { recursive: true, force: true });
+for (const child of ['app', 'screenshots', 'dossier.json']) {
+  rmSync(join(outDir, child), { recursive: true, force: true });
+}
 mkdirSync(outDir, { recursive: true });
 cpSync(join(repoRoot, 'app'), join(outDir, 'app'), { recursive: true });
 cpSync(join(repoRoot, 'screenshots'), join(outDir, 'screenshots'), { recursive: true });
